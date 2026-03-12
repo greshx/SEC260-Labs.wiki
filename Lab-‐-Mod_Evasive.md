@@ -2,7 +2,7 @@
 Rocky Linux server with apache installed.
 
 ---
-## Installing Mod_Evasive
+## Installing mod_evasive
 
 Since mod_evasive is not packaged in the rocky linux repositories, we will need to compile it from source using apxs.
 
