@@ -1,4 +1,4 @@
-## Preconfig:
+## Preconfig
 Rocky Linux server with apache installed.
 
 ---
