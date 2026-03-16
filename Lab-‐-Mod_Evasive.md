@@ -8,9 +8,7 @@ Since mod_evasive is not packaged in the rocky linux repositories, we will need 
 
 1. Install the required build tools and dependencies:
 ~~~
-dnf install httpd-devel gcc make git -y
-dnf install redhat-rpm-config -y
-dnf install -y policycoreutils-python-utils
+dnf install httpd-devel gcc make git redhat-rpm-config policycoreutils-python-utils -y
 ~~~
 2. Download mod_evasive source:
 ~~~
